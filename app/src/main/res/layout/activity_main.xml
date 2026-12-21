@@ -100,12 +100,13 @@
 
     <Button
         android:id="@+id/btConfirm"
-        style="@style/Widget.MaterialComponents.Button.TextButton"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="8dp"
         android:layout_marginEnd="4dp"
         android:layout_marginBottom="8dp"
+        android:clickable="false"
+        android:focusable="false"
         android:text="@string/bt_confirm"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@+id/btSend"
@@ -115,12 +116,13 @@
 
     <Button
         android:id="@+id/btSend"
-        style="@style/Widget.MaterialComponents.Button.TextButton"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="4dp"
         android:layout_marginEnd="4dp"
         android:layout_marginBottom="8dp"
+        android:clickable="false"
+        android:focusable="false"
         android:text="@string/bt_send"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toStartOf="@+id/btClear"
@@ -129,16 +131,18 @@
 
     <Button
         android:id="@+id/btClear"
-        style="@style/Widget.MaterialComponents.Button.TextButton"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="4dp"
         android:layout_marginEnd="8dp"
         android:layout_marginBottom="8dp"
+        android:clickable="false"
+        android:focusable="false"
         android:text="@string/bt_clear"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_weight="1"
         app:layout_constraintStart_toEndOf="@+id/btSend" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
