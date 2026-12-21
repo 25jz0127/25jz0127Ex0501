@@ -24,4 +24,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Ex0501"
 include(":app")
- 
